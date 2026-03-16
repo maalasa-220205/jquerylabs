@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Style Manipulation</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+
+$(document).ready(function(){
+
+$("#colorBtn").click(function(){
+$("#text").css("color","green");
+});
+
+$("#addClass").click(function(){
+$("#text").addClass("highlight");
+});
+
+$("#toggle").click(function(){
+$("#text").toggleClass("highlight");
+});
+
+});
+
+</script>
+
+</head>
+
+<body>
+
+<h2 id="text">Style Manipulation Example</h2>
+
+<button id="colorBtn">Change Color</button>
+
+<button id="addClass">Add Class</button>
+
+<button id="toggle">Toggle Class</button>
+
+</body>
+
+</html>

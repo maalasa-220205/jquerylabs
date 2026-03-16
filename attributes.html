@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Attributes</title>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+
+$(document).ready(function(){
+
+$("#changeImg").click(function(){
+
+$("#myImg").attr("src","https://picsum.photos/200");
+
+});
+
+$("#disable").click(function(){
+
+$("#check").prop("disabled",true);
+
+});
+
+$("#getValue").click(function(){
+
+alert($("#name").val());
+
+});
+
+});
+
+</script>
+
+</head>
+
+<body>
+
+<h2>Attribute Methods</h2>
+
+<img id="myImg" src="https://via.placeholder.com/200">
+
+<br><br>
+
+<button id="changeImg">Change Image</button>
+
+<br><br>
+
+<input type="checkbox" id="check">Accept Terms
+<button id="disable">Disable Checkbox</button>
+
+<br><br>
+
+<input type="text" id="name" placeholder="Enter Name">
+<button id="getValue">Get Value</button>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Selectors</title>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(document).ready(function(){
+
+$("button").click(function(){
+
+$("p:first").css("color","red");
+
+$("p:last").css("color","blue");
+
+$("p:eq(1)").css("background","yellow");
+
+$("p:even").css("font-weight","bold");
+
+});
+
+});
+</script>
+
+</head>
+
+<body>
+
+<h2>jQuery Selectors Example</h2>
+
+<p>Paragraph 1</p>
+<p>Paragraph 2</p>
+<p>Paragraph 3</p>
+<p>Paragraph 4</p>
+
+<button>Apply Selectors</button>
+
+</body>
+</html>

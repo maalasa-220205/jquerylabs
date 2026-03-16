@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Effects</title>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+
+$(document).ready(function(){
+
+$("#hide").click(function(){
+$("#box").hide();
+});
+
+$("#show").click(function(){
+$("#box").show();
+});
+
+$("#fade").click(function(){
+$("#box").fadeToggle();
+});
+
+$("#slide").click(function(){
+$("#box").slideToggle();
+});
+
+$("#animate").click(function(){
+
+$("#box").animate({
+left:'250px',
+opacity:'0.5',
+height:'150px',
+width:'150px'
+});
+
+});
+
+});
+
+</script>
+
+</head>
+
+<body>
+
+<h2>jQuery Effects</h2>
+
+<button id="hide">Hide</button>
+<button id="show">Show</button>
+<button id="fade">Fade</button>
+<button id="slide">Slide</button>
+<button id="animate">Animate</button>
+
+<br><br>
+
+<div id="box" style="background:red;width:100px;height:100px;position:relative"></div>
+
+</body>
+</html>

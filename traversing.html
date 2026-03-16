@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Traversing</title>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+
+$(document).ready(function(){
+
+$("#parentBtn").click(function(){
+$("#child").parent().css("border","3px solid red");
+});
+
+$("#childBtn").click(function(){
+$("#parent").children().css("background","yellow");
+});
+
+$("#sibBtn").click(function(){
+$("#item2").siblings().css("color","blue");
+});
+
+});
+
+</script>
+
+</head>
+
+<body>
+
+<div id="parent">
+
+<ul>
+
+<li>Item 1</li>
+<li id="item2">Item 2</li>
+<li id="child">Item 3</li>
+
+</ul>
+
+</div>
+
+<button id="parentBtn">Highlight Parent</button>
+<button id="childBtn">Highlight Children</button>
+<button id="sibBtn">Highlight Siblings</button>
+
+</body>
+</html>
