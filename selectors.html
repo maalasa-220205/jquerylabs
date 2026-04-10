@@ -1,41 +1,148 @@
 <!DOCTYPE html>
 <html>
+
 <head>
 
-<title>Selectors</title>
+<title>jQuery Selectors</title>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
 
 <script>
+
 $(document).ready(function(){
 
-$("button").click(function(){
+/* ---------------- BASIC SELECTORS ---------------- */
+
+$("#basicBtn").click(function(){
+
+$("p").css("color","blue");              // $("element")
+
+$("#special").css("background","yellow"); // $("#id")
+
+$(".note").css("font-weight","bold");     // $(".class")
+
+$("h3,p").css("border","1px solid red");  // $("element,element")
+
+});
+
+
+/* ---------------- HIERARCHY SELECTORS ---------------- */
+
+$("#hierBtn").click(function(){
+
+$("div p").css("background","lightgreen");   // $("parent child")
+
+$("ul > li").css("color","purple");          // $("parent > child")
+
+$("#first + p").css("font-size","20px");     // $("prev + next")
+
+$("#first ~ p").css("background","pink");    // $("prev ~ siblings")
+
+});
+
+
+/* ---------------- FILTER SELECTORS ---------------- */
+
+$("#filterBtn").click(function(){
 
 $("p:first").css("color","red");
 
-$("p:last").css("color","blue");
+$("p:last").css("color","green");
 
-$("p:eq(1)").css("background","yellow");
+$("p:eq(2)").css("background","yellow");
 
 $("p:even").css("font-weight","bold");
 
+$("p:odd").css("font-style","italic");
+
+$("p:not(.note)").css("border","2px solid black");
+
+});
+
+
+/* ---------------- ATTRIBUTE SELECTORS ---------------- */
+
+$("#attrBtn").click(function(){
+
+$("[title]").css("background","lightblue");
+
+$("[type='text']").css("border","3px solid red");
+
+$("[href^='https']").css("color","green");
+
+$("[href$='.com']").css("font-weight","bold");
+
+$("[href*='google']").css("background","yellow");
+
 });
 
 });
+
 </script>
 
 </head>
 
 <body>
 
-<h2>jQuery Selectors Example</h2>
+<h2>jQuery Selectors Lab</h2>
+
+<h3>Basic Selectors</h3>
 
 <p>Paragraph 1</p>
-<p>Paragraph 2</p>
-<p>Paragraph 3</p>
-<p>Paragraph 4</p>
+<p id="special">Paragraph with ID</p>
+<p class="note">Paragraph with class</p>
+<p class="note">Another class paragraph</p>
 
-<button>Apply Selectors</button>
+<button id="basicBtn">Run Basic Selectors</button>
+
+<hr>
+
+<h3>Hierarchy Selectors</h3>
+
+<div>
+<p>Paragraph inside div</p>
+</div>
+
+<ul>
+<li>Item 1</li>
+<li>Item 2</li>
+</ul>
+
+<p id="first">First paragraph</p>
+<p>Next paragraph</p>
+<p>Another sibling paragraph</p>
+
+<button id="hierBtn">Run Hierarchy Selectors</button>
+
+<hr>
+
+<h3>Filter Selectors</h3>
+
+<p>Filter Paragraph 1</p>
+<p class="note">Filter Paragraph 2</p>
+<p>Filter Paragraph 3</p>
+<p>Filter Paragraph 4</p>
+
+<button id="filterBtn">Run Filter Selectors</button>
+
+<hr>
+
+<h3>Attribute Selectors</h3>
+
+<a href="https://google.com">Google</a><br>
+<a href="https://example.com">Example</a><br>
+<a href="http://test.org">Test</a>
+
+<br><br>
+
+<input type="text" placeholder="Enter name">
+<input type="password">
+
+<p title="info">Paragraph with title attribute</p>
+
+<button id="attrBtn">Run Attribute Selectors</button>
 
 </body>
+
 </html>
